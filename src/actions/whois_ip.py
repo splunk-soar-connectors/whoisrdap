@@ -66,12 +66,8 @@ class NetworkOutput(ActionOutput):
     cidr: str | None = OutputField(column_name="CIDR")
     country: str | None = OutputField(column_name="Country")
     name: str | None = OutputField(column_name="Name")
-    start_address: str | None = OutputField(
-        cef_types=["ip", "ipv6"], column_name="Start Address"
-    )
-    end_address: str | None = OutputField(
-        cef_types=["ip", "ipv6"], column_name="End Address"
-    )
+    start_address: str | None = OutputField(cef_types=["ip", "ipv6"], column_name="Start Address")
+    end_address: str | None = OutputField(cef_types=["ip", "ipv6"], column_name="End Address")
     events: list[EventOutput] | None
     handle: str | None
     ip_version: str | None
